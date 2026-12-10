@@ -1,0 +1,42 @@
+[
+  {
+    "id": "083c1fe6-f5f8-463d-94e8-d2c7f1c2033c",
+    "title": "수업",
+    "location": "가톨릭관동대학교",
+    "departure_location": "강릉역",
+    "date": "2026-12-11",
+    "start_time": "14:00",
+    "departure_time": "13:35",
+    "travel_minutes": 15,
+    "buffer_minutes": 10,
+    "preparation_minutes": 20,
+    "mobility_mode": "car",
+    "memo": "",
+    "icon": "📅",
+    "status": "예정",
+    "departure_lat": null,
+    "departure_lon": null,
+    "destination_lat": null,
+    "destination_lon": null
+  },
+  {
+    "id": "b0b5ce21-0b53-4f0d-9218-a5c0a1cccbe5",
+    "title": "수업",
+    "location": "가톨릭관동대학교",
+    "departure_location": "강릉역",
+    "date": "2026-12-11",
+    "start_time": "14:00",
+    "departure_time": "13:35",
+    "travel_minutes": 15,
+    "buffer_minutes": 10,
+    "preparation_minutes": 20,
+    "mobility_mode": "car",
+    "memo": "",
+    "icon": "📅",
+    "status": "예정",
+    "departure_lat": null,
+    "departure_lon": null,
+    "destination_lat": null,
+    "destination_lon": null
+  }
+]

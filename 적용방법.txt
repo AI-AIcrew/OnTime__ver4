@@ -1,0 +1,24 @@
+OnTime Streamlit(ver3) 2차 수정본 적용 방법
+
+1. 지금 쓰는 프로젝트 폴더를 통째로 백업합니다.
+2. 압축을 풀고 아래 파일·폴더를 모두 덮어씁니다.
+   app.py, requirements.txt, README.md, 적용방법.txt
+   models/schedule.py
+   services/ai_guard.py, services/schedule_service.py, services/browser_store.py(새 파일)
+   docs/시스템_프롬프트_전문.md(새 파일), tests/test_ai_guard.py(새 파일)
+3. .env 파일과 data 폴더는 덮어쓰거나 지우지 마세요(키와 내 일정이 들어 있습니다).
+   .env 예:
+     GEMINI_API_KEY=발급받은_키
+     GEMINI_MODEL=gemini-3.5-flash-lite
+     ONTIME_CONTACT=팀_이메일(선택)
+4. 이번에 지운 파일(GitHub 저장소에서도 지워 주세요)
+   - schedule_manager.py : 어디에서도 쓰지 않는 예전 코드
+   - README_설치.txt     : 내용을 README.md와 이 파일로 합쳤습니다
+5. PowerShell에서 프로젝트 폴더로 이동한 뒤:
+     python -m pip install -r requirements.txt
+     python -m streamlit run app.py
+6. (선택) 자동 테스트:
+     python -m pip install pytest
+     python -m pytest tests -q
+7. Streamlit Cloud에 배포할 때: Advanced settings에서 Python 3.12 선택,
+   Secrets에 GEMINI_API_KEY = "발급받은_키" 입력. 채팅·문서에 붙여 넣은 적 있는 키는 새로 발급받아 쓰세요.
